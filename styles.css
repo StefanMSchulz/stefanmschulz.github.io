@@ -417,6 +417,26 @@ h1 {
     gap: 1.25rem;
 }
 
+/* Year dividers between publication groups: "2027 ────────" */
+.pub-year {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: .75rem;
+    font-family: var(--font-mono);
+    font-size: .95rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+.pub-year:first-child { margin-top: 0; }
+.pub-year::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--accent);
+    opacity: .55;
+}
+
 .pub {
     display: grid;
     grid-template-columns: clamp(12rem, 26%, 17rem) 1fr;
@@ -453,6 +473,32 @@ h1 {
 }
 .pub-thumb-photo img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pub:hover .pub-thumb img { transform: scale(1.03); }
+
+/* Placeholder for papers whose teaser image isn't ready yet:
+   <div class="pub-thumb pub-thumb-soon" aria-hidden="true"><span>Teaser soon</span></div>
+   The band runs along the tile's diagonal, lower left to upper right (atan(3/4) for 4:3 tiles). */
+.pub-thumb-soon {
+    background:
+        repeating-linear-gradient(-45deg, transparent 0 10px, color-mix(in srgb, var(--border) 60%, transparent) 10px 11px),
+        var(--surface-2);
+}
+.pub-thumb-soon span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 160%;
+    padding: .4rem 0;
+    transform: translate(-50%, -50%) rotate(-36.87deg);
+    background: #dc2626;
+    color: #fff;
+    font-family: var(--font-mono);
+    font-size: .78rem;
+    font-weight: 500;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+}
 
 .pub-body { display: flex; flex-direction: column; min-width: 0; }
 
@@ -543,6 +589,7 @@ h1 {
 @media (max-width: 720px) {
     .pub { grid-template-columns: 1fr; }
     .pub-thumb { aspect-ratio: 16 / 9; }
+    .pub-thumb-soon span { transform: translate(-50%, -50%) rotate(-29.36deg); }
 }
 
 

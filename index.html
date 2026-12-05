@@ -13,7 +13,7 @@
     <meta property="og:title" content="Stefan Schulz · PhD Candidate in Computer Graphics & Vision">
     <meta property="og:description" content="Differentiable scene representations for 4D capture, reconstruction and synthesis. University of Bonn.">
     <meta property="og:url" content="https://stefanmschulz.github.io/">
-    <meta property="og:image" content="https://stefanmschulz.github.io/assets/web/profile.jpg">
+    <meta property="og:image" content="https://stefanmschulz.github.io/assets/profile.jpg">
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white'%3ESS%3C/text%3E%3C/svg%3E">
@@ -38,7 +38,7 @@
         "@type": "Person",
         "name": "Stefan Schulz",
         "url": "https://stefanmschulz.github.io/",
-        "image": "https://stefanmschulz.github.io/assets/web/profile.jpg",
+        "image": "https://stefanmschulz.github.io/assets/profile.jpg",
         "jobTitle": "PhD Candidate",
         "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Bonn" },
         "knowsAbout": ["Computer Graphics", "Computer Vision", "Neural Rendering", "3D Reconstruction", "Gaussian Splatting"],
@@ -87,7 +87,7 @@
 
         <!-- ============ HERO ============ -->
         <section id="top" class="hero container">
-            <img src="assets/web/profile.jpg" width="640" height="640" alt="Portrait of Stefan Schulz" class="hero-photo" fetchpriority="high">
+            <img src="assets/profile.jpg" width="640" height="640" alt="Portrait of Stefan Schulz" class="hero-photo" fetchpriority="high">
 
             <div class="hero-text">
                 <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to research internships</p>
@@ -160,10 +160,100 @@
             <h2 class="section-label">Publications</h2>
             <p class="section-note"><span class="me">Highlighted</span> = me · * = equal contribution</p>
 
+            <!-- VISAPP 2027 -->
+
             <ol class="pub-list">
+                <li class="pub-year"><span>2027</span></li>
+
+                <li class="pub">
+                    <a class="pub-thumb pub-thumb-photo" href="https://stefanmschulz.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="assets/publications/Exploiting_Trajectories_VISAPP.png" width="500" height="398" loading="lazy" alt="">
+                    </a>
+                    <div class="pub-body">
+                        <p class="pub-venue"><span class="venue-tag">VISAPP</span> 2027</p>
+                        <h3 class="pub-title">Exploiting Inter-Trajectory Redundancy for Compressing 4D Gaussian Splatting</h3>
+                        <p class="pub-authors"><span class="me">Stefan Schulz</span>, Fernando Edelstein, Hannah Dröge, Reinhard Klein, Markus Plack</p>
+                        <p class="pub-summary">
+                            Gaussians on the same moving surface follow highly correlated trajectories. We represent them
+                            with a compact shared motion basis instead of storing each one separately, cutting the bitstream
+                            by 22.8–33.9% over state-of-the-art compressed 4DGS at equal or better quality, with no changes
+                            to the rasterizer and no extra rendering cost.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file"/></svg>Paper - Soon</a>
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg>Code - Soon</a>
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-globe"/></svg>Project page - Soon</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="pub">
+                    <a class="pub-thumb" href="https://stefanmschulz.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="assets/publications/3DTV_VISAPP.jpg" width="960" height="901" loading="lazy" alt="">
+                    </a>
+                    <div class="pub-body">
+                        <p class="pub-venue"><span class="venue-tag">VISAPP</span> 2027</p>
+                        <h3 class="pub-title">3DTV: A Feedforward Interpolation Network for Real-Time View Synthesis</h3>
+                        <p class="pub-authors"><span class="me">Stefan Schulz</span>, Fernando Edelstein, Hannah Dröge, Matthias B. Hullin, Markus Plack</p>
+                        <p class="pub-summary">
+                            A feedforward network for real-time view synthesis that interpolates new viewpoints 
+                            from a few nearby cameras without per-scene training, aimed at AR/VR, telepresence 
+                            and live multi-view streaming.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/pdf/2604.11211" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file"/></svg>Paper - Soon</a>
+                            <a href="https://github.com/StefanMSchulz/3DTV" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg>Code - Soon</a>
+                            <a href="https://stefanmschulz.github.io/3DTV_webpage/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-globe"/></svg>Project page - Soon</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="pub">
+                    <a class="pub-thumb pub-thumb-photo" href="https://stefanmschulz.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="assets/publications/Aligning_Inverse_VISAPP.png" width="500" height="398" loading="lazy" alt="">
+                    </a>
+                    <div class="pub-body">
+                        <p class="pub-venue"><span class="venue-tag">VISAPP</span> 2027</p>
+                        <h3 class="pub-title">Aligning the Inverse: Learned Motion Compensation for Gradient-Illumination Appearance Capture</h3>
+                        <p class="pub-authors">Fernando Edelstein*, <span class="me">Stefan Schulz*</span>, Matthias B. Hullin, Reinhard Klein</p>
+                        <p class="pub-summary">
+                            Gradient-illumination capture assumes the subject stays perfectly still between frames. We cast
+                            alignment as motion-aware inverse relighting, solved in a single feed-forward pass that jointly
+                            aligns the captures and estimates albedo, roughness and normal maps: faster and more robust than
+                            optical-flow pipelines, and extending gradient photometric stereo to moving subjects.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file"/></svg>Paper - Soon</a>
+                            <a href="https://github.com/StefanMSchulz/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg>Code - Soon</a>
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-globe"/></svg>Project page - Soon</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="pub">
+                    <a class="pub-thumb pub-thumb-photo" href="https://stefanmschulz.github.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="assets/publications/Sharper_Together_VISAPP.png" width="500" height="398" loading="lazy" alt="">
+                    </a>
+                    <div class="pub-body">
+                        <p class="pub-venue"><span class="venue-tag">VISAPP</span> 2027</p>
+                        <h3 class="pub-title">Sharper Together: Cross-Camera Feature Alignment for Multi-View Consistent Super-Resolution</h3>
+                        <p class="pub-authors">Fernando Edelstein, <span class="me">Stefan Schulz</span>, Reinhard Klein, Markus Plack</p>
+                        <p class="pub-summary">
+                            Instead of hallucinating detail per image, we recover it from calibrated neighbouring cameras
+                            using geometry-aware cross-view attention and a multi-view consistency discriminator. The result
+                            is sharper, view-consistent images that also improve downstream 3D reconstruction.
+                        </p>
+                        <div class="pub-links">
+                            <a href="https://stefanmschulz.github.io/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file"/></svg>Paper - Soon</a>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- WACV 2027 -->
+
                 <li class="pub">
                     <a class="pub-thumb pub-thumb-photo" href="https://stefanmschulz.github.io/TAC-4DGS_webpage/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/web/tac4dgs.webp" width="500" height="398" loading="lazy" alt="">
+                        <img src="assets/publications/TAC4DGS_WACV.webp" width="500" height="398" loading="lazy" alt="">
                     </a>
                     <div class="pub-body">
                         <p class="pub-venue"><span class="venue-tag">WACV</span> 2027</p>
@@ -182,30 +272,13 @@
                     </div>
                 </li>
 
-                <li class="pub">
-                    <a class="pub-thumb" href="https://stefanmschulz.github.io/TAC-4DGS_webpage/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/web/3dtv.png" width="960" height="901" loading="lazy" alt="">
-                    </a>
-                    <div class="pub-body">
-                        <p class="pub-venue"><span class="venue-tag">arXiv Preprint</span> 2026</p>
-                        <h3 class="pub-title">3DTV: A Feedforward Interpolation Network for Real-Time View Synthesis</h3>
-                        <p class="pub-authors"><span class="me">Stefan Schulz</span>, Fernando Edelstein, Hannah Dröge, Matthias B. Hullin, Markus Plack</p>
-                        <p class="pub-summary">
-                            A feedforward network for real-time view synthesis that interpolates new viewpoints 
-                            from a few nearby cameras without per-scene training, aimed at AR/VR, telepresence 
-                            and live multi-view streaming.
-                        </p>
-                        <div class="pub-links">
-                            <a href="https://arxiv.org/pdf/2604.11211" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file"/></svg>Paper</a>
-                            <a href="https://github.com/StefanMSchulz/3DTV" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg>Code - Soon</a>
-                            <a href="https://stefanmschulz.github.io/3DTV_webpage/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-globe"/></svg>Project page - Soon</a>
-                        </div>
-                    </div>
-                </li>
+                <!-- ICLR 2025 -->
+
+                <li class="pub-year"><span>2025</span></li>
 
                 <li class="pub">
                     <a class="pub-thumb" href="https://wandeln.github.io/Metamizer_webpage/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/web/metamizer.jpg" width="960" height="901" loading="lazy" alt="">
+                        <img src="assets/publications/Metamizer_ICLR.jpg" width="960" height="901" loading="lazy" alt="">
                     </a>
                     <div class="pub-body">
                         <p class="pub-venue"><span class="venue-tag">ICLR</span> 2025</p>
@@ -223,9 +296,13 @@
                     </div>
                 </li>
 
+                <!-- MDPI Sensors 2024 -->
+
+                <li class="pub-year"><span>2024</span></li>
+
                 <li class="pub">
                     <a class="pub-thumb" href="https://www.mdpi.com/1424-8220/24/5/1604" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/web/partialconv.png" width="546" height="357" loading="lazy" alt="">
+                        <img src="assets/publications/Partialconv_Sensors.png" width="546" height="357" loading="lazy" alt="">
                     </a>
                     <div class="pub-body">
                         <p class="pub-venue"><span class="venue-tag">MDPI Sensors</span> 2024</p>
@@ -242,9 +319,13 @@
                     </div>
                 </li>
 
+                <!-- Springer RoboCup 2023 -->
+
+                <li class="pub-year"><span>2023</span></li>
+
                 <li class="pub">
                     <a class="pub-thumb pub-thumb-photo" href="https://arxiv.org/abs/2302.02956" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <img src="assets/web/robocup.jpg" width="960" height="583" loading="lazy" alt="">
+                        <img src="assets/publications/Robocup_Springer.jpg" width="960" height="583" loading="lazy" alt="">
                     </a>
                     <div class="pub-body">
                         <p class="pub-venue"><span class="venue-tag">RoboCup</span> 2023 · Springer</p>
